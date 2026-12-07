@@ -11,8 +11,8 @@
   <a href="https://github.com/hafizoglunet/pardusgruponarici/releases/latest">
     <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.0-0284c7?style=for-the-badge" alt="Sürüm v1.0.0">
   </a>
-  <a href="https://www.hafizoglu.net">
-    <img src="https://img.shields.io/badge/Web-www.hafizoglu.net-d97706?style=for-the-badge" alt="Hafizoglu.NeT">
+  <a href="https://www.hafizoglu.net/pardus-etap-tek-tikla-grub-onarici-ve-cokme-onleyici-iso/">
+    <img src="https://img.shields.io/badge/Destek%20ve%20Yorumlar-Hafizoglu.NeT-d97706?style=for-the-badge" alt="Destek ve Yorumlar">
   </a>
 </p>
 
@@ -104,7 +104,9 @@ Henüz çökmemiş, aktif çalışan Pardus ETAP 23 / ETAP 19 tahtaları öncede
 
 ---
 
-## 🌐 İletişim ve Kaynak
+## 💬 Destek, Soru ve Yorumlar
 
-- **Geliştirici & Sunum:** Mahmut Hafızoğlu — [www.hafizoglu.net](https://www.hafizoglu.net)
-- Okullardaki etkileşimli tahtalar için hazırlanan diğer araç ve dokümanlara [www.hafizoglu.net](https://www.hafizoglu.net) üzerinden ulaşabilirsiniz.
+Kurulum, kullanım deneyimleriniz, soru, görüş ve destek talepleriniz için resmi konu ve yorum sayfasını ziyaret edebilirsiniz:
+
+- 💬 **Destek ve Yorum Adresi:** [https://www.hafizoglu.net/pardus-etap-tek-tikla-grub-onarici-ve-cokme-onleyici-iso/](https://www.hafizoglu.net/pardus-etap-tek-tikla-grub-onarici-ve-cokme-onleyici-iso/)
+- 🌐 **Geliştirici & Diğer Araçlar:** Mahmut Hafızoğlu — [www.hafizoglu.net](https://www.hafizoglu.net)
