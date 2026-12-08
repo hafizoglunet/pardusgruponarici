@@ -64,7 +64,9 @@ MEB **Faz 2** (ve UEFI tabanlı Faz 1 Yükseltilmiş / Faz 3) **Pardus ETAP** et
 | :--- | :--- |
 | **Dosya Adı** | `Hafizoglu_ETAP_Grub_Onarici.iso` |
 | **Dosya Boyutu** | `195.00 MB` (`204,472,320` bayt) |
-| **SHA256 Özeti** | `d4e9cd3f70e85f5ce76f56d85279a8b7dd25da926b4723e4bed9f78322d10a62` |
+| **MD5 Özeti** | `181edbd45eee63f1fd9befcbe05ce2c2` |
+| **SHA-1 Özeti** | `e268272e92d21cc0f22b2559f13b11ddfa3443a5` |
+| **SHA-256 Özeti** | `d4e9cd3f70e85f5ce76f56d85279a8b7dd25da926b4723e4bed9f78322d10a62` |
 | **Önyükleme Desteği** | UEFI (`x86_64` / Secure Boot Uyumlu) & Legacy BIOS (ISOHybrid MBR + GPT) |
 | **Dahili `.deb` Paketi** | ISO içerisinde `/PARDUS_DEB/hafizoglu-etap-cokme-onleyici_1.0.0_all.deb` olarak mevcuttur |
 
