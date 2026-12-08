@@ -6,7 +6,10 @@
 
 <p align="center">
   <a href="https://github.com/hafizoglunet/pardusgruponarici/releases/latest/download/Hafizoglu_ETAP_Grub_Onarici.iso">
-    <img src="https://img.shields.io/badge/%C4%B0ND%C4%B0R-Hafizoglu__ETAP__Grub__Onarici.iso%20(195%20MB)-16a34a?style=for-the-badge&logo=linux&logoColor=white" alt="ISO İndir">
+    <img src="https://img.shields.io/badge/%C4%B0ND%C4%B0R-ISO%20%C4%B0maj%C4%B1%20(195%20MB)-16a34a?style=for-the-badge&logo=linux&logoColor=white" alt="ISO İndir">
+  </a>
+  <a href="https://github.com/hafizoglunet/pardusgruponarici/releases/latest/download/hafizoglu-etap-cokme-onleyici_1.0.0_all.deb">
+    <img src="https://img.shields.io/badge/%C4%B0ND%C4%B0R-.DEB%20Paketi%20(4%20KB)-2563eb?style=for-the-badge&logo=debian&logoColor=white" alt="DEB İndir">
   </a>
   <a href="https://github.com/hafizoglunet/pardusgruponarici/releases/latest">
     <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.0-0284c7?style=for-the-badge" alt="Sürüm v1.0.0">
@@ -58,17 +61,17 @@ MEB **Faz 2** (ve UEFI tabanlı Faz 1 Yükseltilmiş / Faz 3) **Pardus ETAP** et
 
 ## 📥 İndirme ve Doğrulama Bilgileri
 
-👉 **[Doğrudan İndir: Hafizoglu_ETAP_Grub_Onarici.iso (195 MB)](https://github.com/hafizoglunet/pardusgruponarici/releases/latest/download/Hafizoglu_ETAP_Grub_Onarici.iso)**
+- 👉 **[Doğrudan İndir (USB Kurtarma): `Hafizoglu_ETAP_Grub_Onarici.iso` (195 MB)](https://github.com/hafizoglunet/pardusgruponarici/releases/latest/download/Hafizoglu_ETAP_Grub_Onarici.iso)**
+- 👉 **[Doğrudan İndir (Açık Tahtalar İçin): `hafizoglu-etap-cokme-onleyici_1.0.0_all.deb` (4 KB)](https://github.com/hafizoglunet/pardusgruponarici/releases/latest/download/hafizoglu-etap-cokme-onleyici_1.0.0_all.deb)**
 
 | Özellik | Değer |
 | :--- | :--- |
-| **Dosya Adı** | `Hafizoglu_ETAP_Grub_Onarici.iso` |
-| **Dosya Boyutu** | `195.00 MB` (`204,472,320` bayt) |
-| **MD5 Özeti** | `181edbd45eee63f1fd9befcbe05ce2c2` |
-| **SHA-1 Özeti** | `e268272e92d21cc0f22b2559f13b11ddfa3443a5` |
-| **SHA-256 Özeti** | `d4e9cd3f70e85f5ce76f56d85279a8b7dd25da926b4723e4bed9f78322d10a62` |
+| **ISO Dosya Adı** | `Hafizoglu_ETAP_Grub_Onarici.iso` (`195.00 MB` / `204,472,320` bayt) |
+| **ISO MD5 Özeti** | `181edbd45eee63f1fd9befcbe05ce2c2` |
+| **ISO SHA-1 Özeti** | `e268272e92d21cc0f22b2559f13b11ddfa3443a5` |
+| **ISO SHA-256 Özeti** | `d4e9cd3f70e85f5ce76f56d85279a8b7dd25da926b4723e4bed9f78322d10a62` |
+| **DEB Paketi** | `hafizoglu-etap-cokme-onleyici_1.0.0_all.deb` (`4,150` bayt — SHA-256: `8fd38e4aa927760efb6c7771a8e6ab2e7e42b74564f2191857e540baab24d873`) |
 | **Önyükleme Desteği** | UEFI (`x86_64` / Secure Boot Uyumlu) & Legacy BIOS (ISOHybrid MBR + GPT) |
-| **Dahili `.deb` Paketi** | ISO içerisinde `/PARDUS_DEB/hafizoglu-etap-cokme-onleyici_1.0.0_all.deb` olarak mevcuttur |
 
 ---
 
@@ -98,8 +101,8 @@ MEB **Faz 2** (ve UEFI tabanlı Faz 1 Yükseltilmiş / Faz 3) **Pardus ETAP** et
 ### 3️⃣ Açık ve Sağlam Pardus Tahtalara Masaüstünden Koruma Kurulumu (`.deb`)
 Henüz çökmemiş, aktif çalışan Pardus ETAP 23 / ETAP 19 tahtaları önceden koruma altına almak için USB'den boot etmenize gerek yoktur:
 
-1. Hazırladığınız USB belleği (veya ISO dosyasını) açık Pardus tahtaya takın.
-2. İçerisindeki **`/PARDUS_DEB/hafizoglu-etap-cokme-onleyici_1.0.0_all.deb`** paketine çift tıklayıp **Pardus Paket Kurucu** ile kurun veya uçbirimde şu komutu çalıştırın:
+1. 👉 **[`hafizoglu-etap-cokme-onleyici_1.0.0_all.deb` (4 KB) paketini doğrudan indirin](https://github.com/hafizoglunet/pardusgruponarici/releases/latest/download/hafizoglu-etap-cokme-onleyici_1.0.0_all.deb)** *(ayrıca ISO içindeki `/PARDUS_DEB/` klasöründe de bulunur)*.
+2. İndirdiğiniz `.deb` dosyasına çift tıklayıp **Pardus Paket Kurucu** ile kurun veya uçbirimde şu komutu çalıştırın:
    ```bash
    sudo dpkg -i hafizoglu-etap-cokme-onleyici_1.0.0_all.deb
    ```
